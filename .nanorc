@@ -1,3 +1,34 @@
-include "/opt/homebrew/Cellar/nano/*/share/nano/*.nanorc"
+## Syntax highlighting (Homebrew nano's bundled definitions)
+include "/opt/homebrew/share/nano/*.nanorc"
+
+## Editing
 set tabsize 4
 set tabstospaces
+set autoindent
+set smarthome
+set trimblanks
+set zap
+set historylog
+set positionlog
+set matchbrackets "(<[{)>]}"
+
+## Display
+set linenumbers
+set indicator
+set minibar
+set softwrap
+set atblanks
+set guidestripe 100
+set mouse
+set stateflags
+
+## Colours
+set titlecolor bold,white,blue
+set promptcolor lightwhite,grey
+set statuscolor bold,white,green
+set errorcolor bold,white,red
+set selectedcolor lightwhite,magenta
+set stripecolor ,#222
+set numbercolor cyan
+set keycolor cyan
+set functioncolor green
