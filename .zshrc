@@ -13,6 +13,10 @@ export HOMEBREW_CASK_OPTS="--appdir=$HOME/Applications"
 # dont autoupdate homebrew on every run
 export HOMEBREW_AUTO_UPDATE_SECS=604800
 
+## docker (colima)
+# For tools that ignore docker contexts and expect /var/run/docker.sock
+export DOCKER_HOST="unix://$HOME/.colima/default/docker.sock"
+
 # global pip install w/o active venv
 gpip(){
     PIP_REQUIRE_VIRTUALENV="0" python -m pip "$@"
@@ -38,8 +42,6 @@ alias newts="npm init -y && npm i -D typescript ts-node eslint prettier @types/n
 
 alias newresume="docker run --rm -v /Users/nq/Documents/cv/yml:/home/yamlresume yamlresume/yamlresume new"
 alias buildresume="docker run --rm -v /Users/nq/Documents/cv/yml:/home/yamlresume yamlresume/yamlresume build"
-
-alias lzd='lazydocker'
 
 # custom functions
 gcw() {
